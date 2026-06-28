@@ -1,0 +1,58 @@
+{
+  "easyocr@clean": {
+    "cer_before": 2.82,
+    "cer_after": 2.62,
+    "chrf_before": 93.55,
+    "chrf_after": 95.04,
+    "wer_before": 8.94,
+    "wer_after": 5.27
+  },
+  "easyocr@blur": {
+    "cer_before": 3.05,
+    "cer_after": 3.5,
+    "chrf_before": 92.96,
+    "chrf_after": 94.35,
+    "wer_before": 10.19,
+    "wer_after": 6.52
+  },
+  "easyocr@noise": {
+    "cer_before": 2.97,
+    "cer_after": 2.73,
+    "chrf_before": 93.27,
+    "chrf_after": 94.93,
+    "wer_before": 9.47,
+    "wer_after": 5.42
+  },
+  "easyocr@lowdpi": {
+    "cer_before": 3.07,
+    "cer_after": 4.53,
+    "chrf_before": 93.18,
+    "chrf_after": 94.1,
+    "wer_before": 10.23,
+    "wer_after": 7.23
+  },
+  "qwen@clean": {
+    "cer_before": 2.35,
+    "cer_after": 2.98,
+    "chrf_before": 93.3,
+    "chrf_after": 92.98,
+    "wer_before": 7.23,
+    "wer_after": 7.88
+  },
+  "unlimited@clean": {
+    "cer_before": 3.2,
+    "cer_after": 4.93,
+    "chrf_before": 91.04,
+    "chrf_after": 89.77,
+    "wer_before": 8.22,
+    "wer_after": 10.04
+  },
+  "deepseek@clean": {
+    "cer_before": 3.58,
+    "cer_after": 5.62,
+    "chrf_before": 93.84,
+    "chrf_after": 92.39,
+    "wer_before": 6.14,
+    "wer_after": 7.69
+  }
+}
